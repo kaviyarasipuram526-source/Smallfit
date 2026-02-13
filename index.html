@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kamalesh 💎</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg,#000814,#001f3f,#002855);
+  color:white;
+  overflow:hidden;
+}
+
+/* Page Layout */
+.page{
+  height:100vh;
+  width:100vw;
+  display:none;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 25px 40px 25px;
+  text-align:center;
+}
+
+.page.active{
+  display:flex;
+  animation:fadeIn 0.8s ease;
+}
+
+/* Text Animation */
+.text{
+  font-size:18px;
+  line-height:1.8;
+  animation:slideDown 1.2s ease;
+}
+
+/* Neon Arrow */
+.arrow{
+  font-size:32px;
+  cursor:pointer;
+  color:#00f5ff;
+  text-shadow:
+      0 0 5px #00f5ff,
+      0 0 15px #00f5ff,
+      0 0 30px #00f5ff,
+      0 0 60px #00f5ff;
+  animation:bounce 1.5s infinite;
+}
+
+/* Animations */
+@keyframes slideDown{
+  from{
+    transform:translateY(-40px);
+    opacity:0;
+  }
+  to{
+    transform:translateY(0);
+    opacity:1;
+  }
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(10px);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+  <div class="text">
+    ELEII KAMALESH UH🩵💎🥺...<br><br>
+    Love you as always raa thambeyyy🫂..
+  </div>
+  <div class="arrow" onclick="nextPage()">↓</div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div class="text">
+    I am sorry for the mess I had done in your life🥺🫴..<br><br>
+    manichuu😩 enakku eppovume nee thambi pullaiyaa kooda venummm ...<br><br>
+    Love you as always nu oru naalum poiyaaa sonnathulla kamalesh uh promichhh😭..nambuuu
+  </div>
+  <div class="arrow" onclick="nextPage()">↓</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <div class="text">
+    Un life la ellaarum yemaathitu poraanga nu nee sonnalla😮‍💨<br><br>
+    naan yemaathuvum illa yemaathavum maatenn unna naan<br><br>
+    unmaiyaave thambi nu dhaa nenachu pesurenn🥺🥺...
+  </div>
+  <div class="arrow" onclick="nextPage()">↓</div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+  <div class="text">
+    Elaarum fake aah ponappo neee dhaan ipdiiyum oru silar irupaanga nu kaatna<br><br>
+    enakku ippovum soldren nee gem laa illa you are treasure...🩵💎..<br><br>
+    I know I am not deserved for your paasam.. anaalum enakku nee venumaeee🫂..
+  </div>
+  <div class="arrow" onclick="nextPage()">↓</div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+  <div class="text">
+    I Don't know about ur love life raaa avunga epdi nu laa enakku theriyaathu<br><br>
+    anaa unakku theriyum la avunga unakku deserved aah illaiyaa nu<br><br>
+    so if she not deserved don't feel for her and move on thangame🫴✨️...<br><br>
+    There is better life for you♾️
+  </div>
+  <div class="arrow" onclick="nextPage()">↓</div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+  <div class="text">
+    Thanks for coming into my life<br><br>
+    🩵💎🫂♾️✨️💫🌚🕊
+  </div>
+  <div class="arrow" onclick="nextPage()">↓</div>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page">
+  <div class="text">
+    Kindly don't leave me daa even evlo perusaaa thappu pannaalum pleachhh🫴
+  </div>
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll(".page");
+
+function nextPage(){
+  pages[currentPage].classList.remove("active");
+  currentPage++;
+  if(currentPage < pages.length){
+    pages[currentPage].classList.add("active");
+  }
+}
+</script>
+
+</body>
+</html>
